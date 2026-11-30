@@ -8,7 +8,7 @@ O LAMEN produz materiais didáticos abertos para o ensino de ciências na Amazô
 
 | Obra | Leitura online |
 |---|---|
-| **Modelagem de Nicho Ecológico e Distribuição de Espécies** — fundamentos, métodos e aplicações práticas em R, MaxEnt e Wallace | [Ler o livro](https://baratadiego.github.io/modelagem-nicho-ecologico/](https://lamen-unifap.github.io/modelagem-nicho-ecologico/)) |
+| **Modelagem de Nicho Ecológico e Distribuição de Espécies** — fundamentos, métodos e aplicações práticas em R, MaxEnt e Wallace | [Ler o livro](https://lamen-unifap.github.io/modelagem-nicho-ecologico/) |
 
 ## Equipe
 
